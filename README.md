@@ -258,12 +258,12 @@ I use match_text.txt to match all my plaatsnamen:
 # Only pass messages when filter matches, format: one string per line, * and ? masks are
 allowed.
 # When empty or all entries are commented with # all messages pass
-*Dordrecht*
-*DORDRT*
-*Zwijndrecht*
-*ZWIJND*
-*Sliedrecht*
-*SLIEDR*
+*Amsterdam*
+*AMSDAM*
+*Amstelveen*
+*AMVEEN*
+*Amsterdam Zuidoost*
+*AMSZO*
 ```
 And ignore_text.txt to ignore unwanted stuff:
 ```
